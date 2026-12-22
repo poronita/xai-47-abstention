@@ -1,0 +1,22 @@
+[
+  {
+    "min_confidence": 0.0,
+    "decided_by_model": 1.0,
+    "accuracy_on_those": 0.97
+  },
+  {
+    "min_confidence": 0.3,
+    "decided_by_model": 0.9811,
+    "accuracy_on_those": 0.9819
+  },
+  {
+    "min_confidence": 0.5,
+    "decided_by_model": 0.8509,
+    "accuracy_on_those": 1.0
+  },
+  {
+    "min_confidence": 0.7,
+    "decided_by_model": 0.6552,
+    "accuracy_on_those": 1.0
+  }
+]
